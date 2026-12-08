@@ -1,0 +1,78 @@
+{
+  "frozen_timestamp": "2026-11-26T00:41:46",
+  "primary_horizon": 5,
+  "champion_model": "Ensemble_XGBoost_HistGB",
+  "top1_single_model": "XGBoost",
+  "top2_single_model": "HistGB",
+  "ensemble_weight_top1": 0.5,
+  "best_params_by_family": {
+    "Ridge": {
+      "alpha": 7701.79829750962
+    },
+    "RandomForest": {
+      "n_estimators": 100,
+      "max_depth": 6,
+      "min_samples_leaf": 145,
+      "max_features": 0.592797576724562
+    },
+    "ExtraTrees": {
+      "n_estimators": 80,
+      "max_depth": 5,
+      "min_samples_leaf": 155,
+      "max_features": 0.4195981825434215
+    },
+    "HistGB": {
+      "max_iter": 146,
+      "max_depth": 3,
+      "learning_rate": 0.01835831878100654,
+      "min_samples_leaf": 92,
+      "l2_regularization": 5.954553793888989
+    },
+    "XGBoost": {
+      "n_estimators": 82,
+      "max_depth": 3,
+      "learning_rate": 0.021421886418348784,
+      "subsample": 0.7368209952651108,
+      "colsample_bytree": 0.7925879806965068,
+      "reg_lambda": 9.093929525644105,
+      "min_child_weight": 87
+    },
+    "LightGBM": {
+      "n_estimators": 108,
+      "num_leaves": 20,
+      "max_depth": 4,
+      "learning_rate": 0.0183234024502698,
+      "subsample": 0.7835558684167139,
+      "colsample_bytree": 0.46974693032602094,
+      "reg_lambda": 11.996621453406359,
+      "min_child_samples": 92
+    },
+    "CatBoost": {
+      "iterations": 152,
+      "depth": 5,
+      "learning_rate": 0.01552587767837672,
+      "l2_leaf_reg": 73.59661480116785,
+      "border_count": 64
+    }
+  },
+  "chosen_calibration_method": "isotonic",
+  "conformal_method": "adaptive_vol_normalized",
+  "fold5_calibration_check": {
+    "raw_brier": 0.24413,
+    "platt_brier": 0.24358,
+    "iso_brier": 0.2435,
+    "raw_ece": 0.03155,
+    "platt_ece": 0.02768,
+    "iso_ece": 0.01921
+  },
+  "fold5_conformal_check": {
+    "std_cov80": 0.6228,
+    "std_cov95": 0.8602,
+    "adp_cov80": 0.8095,
+    "adp_cov95": 0.9598
+  },
+  "hardware": {
+    "device": "CPU (Intel Core i7-12700H)",
+    "threads": 12
+  }
+}

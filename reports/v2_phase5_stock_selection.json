@@ -1,0 +1,65 @@
+{
+  "phase": 5,
+  "gate": "GATE_05_STOCK_SELECTION",
+  "qualified_stocks_count": 52,
+  "top20_symbols": [
+    "SHL.N0000",
+    "AEL.N0000",
+    "TJL.N0000",
+    "SPEN.N0000",
+    "ALUM.N0000",
+    "HNB.N0000",
+    "PLC.N0000",
+    "LGL.X0000",
+    "TKYO.N0000",
+    "LOLC.N0000",
+    "DIAL.N0000",
+    "JINS.N0000",
+    "COMB.N0000",
+    "JKH.N0000",
+    "LIOC.N0000",
+    "VFIN.N0000",
+    "SAMP.N0000",
+    "COMB.X0000",
+    "DIST.N0000",
+    "GRAN.N0000"
+  ],
+  "top20_sectors": {
+    "Capital Goods": 4,
+    "Banks": 4,
+    "Diversified Financials": 3,
+    "Materials": 2,
+    "Food Beverage & Tobacco": 2,
+    "Consumer Durables & Apparel": 1,
+    "Utilities": 1,
+    "Telecommunication Services": 1,
+    "Insurance": 1,
+    "Energy": 1
+  },
+  "ranking_robustness": {
+    "css_count_wt": {
+      "spearman_rho": 0.9839,
+      "p_value": 0.0,
+      "top20_overlap": 18,
+      "top20_jaccard": 0.8182
+    },
+    "css_median": {
+      "spearman_rho": 0.6101,
+      "p_value": 2e-06,
+      "top20_overlap": 14,
+      "top20_jaccard": 0.5385
+    },
+    "css_policy_heavy": {
+      "spearman_rho": 0.9723,
+      "p_value": 0.0,
+      "top20_overlap": 17,
+      "top20_jaccard": 0.7391
+    },
+    "css_election_heavy": {
+      "spearman_rho": 0.9589,
+      "p_value": 0.0,
+      "top20_overlap": 18,
+      "top20_jaccard": 0.8182
+    }
+  }
+}

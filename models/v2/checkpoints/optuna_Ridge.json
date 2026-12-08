@@ -1,0 +1,56 @@
+{
+  "best_params": {
+    "alpha": 7701.79829750962
+  },
+  "best_value": -0.003227,
+  "trials": [
+    {
+      "family": "Ridge",
+      "trial_number": 0,
+      "wf_oos_r2": -0.021304,
+      "wf_mae": 0.034536,
+      "wf_dir_acc_pct": 51.673,
+      "params_json": "{\"alpha\": 363.74585440139055}"
+    },
+    {
+      "family": "Ridge",
+      "trial_number": 1,
+      "wf_oos_r2": -0.003227,
+      "wf_mae": 0.033826,
+      "wf_dir_acc_pct": 50.687,
+      "params_json": "{\"alpha\": 7701.79829750962}"
+    },
+    {
+      "family": "Ridge",
+      "trial_number": 2,
+      "wf_oos_r2": -0.010924,
+      "wf_mae": 0.034125,
+      "wf_dir_acc_pct": 50.896,
+      "params_json": "{\"alpha\": 2417.1857265923227}"
+    },
+    {
+      "family": "Ridge",
+      "trial_number": 3,
+      "wf_oos_r2": -0.014627,
+      "wf_mae": 0.034268,
+      "wf_dir_acc_pct": 51.057,
+      "params_json": "{\"alpha\": 1192.6173789223542}"
+    },
+    {
+      "family": "Ridge",
+      "trial_number": 4,
+      "wf_oos_r2": -0.029728,
+      "wf_mae": 0.034865,
+      "wf_dir_acc_pct": 52.153,
+      "params_json": "{\"alpha\": 114.28087998532376}"
+    },
+    {
+      "family": "Ridge",
+      "trial_number": 5,
+      "wf_oos_r2": -0.029729,
+      "wf_mae": 0.034865,
+      "wf_dir_acc_pct": 52.153,
+      "params_json": "{\"alpha\": 114.26627628169605}"
+    }
+  ]
+}

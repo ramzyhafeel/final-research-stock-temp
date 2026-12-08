@@ -1,0 +1,133 @@
+{
+  "phase": 4,
+  "gate": "GATE_04_EVENT_STUDY",
+  "elapsed_seconds": 94.26,
+  "usable_stock_event_obs": 22261,
+  "events_evaluated": 138,
+  "clusters_evaluated": 128,
+  "stocks_evaluated": 361,
+  "placebo_draws": 10000,
+  "non_event_dates_pool": 3710,
+  "headline_0_5_results": [
+    {
+      "slice_group": "ALL",
+      "slice_name": "All Political Events",
+      "n_obs": 20785,
+      "n_events": 138,
+      "caar_pct": -0.2526,
+      "p_bmp_fdr": 0.35784,
+      "p_cluster_fdr": 0.31665,
+      "p_placebo_fdr": 0.61149
+    },
+    {
+      "slice_group": "CATEGORY",
+      "slice_name": "GOVERNMENT_POLICY",
+      "n_obs": 9447,
+      "n_events": 63,
+      "caar_pct": -0.119,
+      "p_bmp_fdr": 0.38342,
+      "p_cluster_fdr": 0.6713,
+      "p_placebo_fdr": 0.80973
+    },
+    {
+      "slice_group": "CATEGORY",
+      "slice_name": "POLITICAL_ARREST",
+      "n_obs": 5671,
+      "n_events": 34,
+      "caar_pct": -0.3488,
+      "p_bmp_fdr": 0.02479,
+      "p_cluster_fdr": 0.43281,
+      "p_placebo_fdr": 0.67462
+    },
+    {
+      "slice_group": "CATEGORY",
+      "slice_name": "ELECTION",
+      "n_obs": 5667,
+      "n_events": 41,
+      "caar_pct": -0.379,
+      "p_bmp_fdr": 0.38342,
+      "p_cluster_fdr": 0.43527,
+      "p_placebo_fdr": 0.58015
+    },
+    {
+      "slice_group": "ELECTION_TYPE",
+      "slice_name": "Presidential",
+      "n_obs": 1674,
+      "n_events": 10,
+      "caar_pct": -0.7011,
+      "p_bmp_fdr": 0.02275,
+      "p_cluster_fdr": 0.43527,
+      "p_placebo_fdr": 0.61149
+    },
+    {
+      "slice_group": "ELECTION_TYPE",
+      "slice_name": "Parliamentary",
+      "n_obs": 1662,
+      "n_events": 15,
+      "caar_pct": 0.7321,
+      "p_bmp_fdr": 0.00062,
+      "p_cluster_fdr": 0.98276,
+      "p_placebo_fdr": 0.9712
+    },
+    {
+      "slice_group": "ELECTION_TYPE",
+      "slice_name": "Provincial",
+      "n_obs": 1497,
+      "n_events": 10,
+      "caar_pct": -1.1355,
+      "p_bmp_fdr": 0.0,
+      "p_cluster_fdr": 0.43281,
+      "p_placebo_fdr": 0.54493
+    },
+    {
+      "slice_group": "ELECTION_TYPE",
+      "slice_name": "Local",
+      "n_obs": 834,
+      "n_events": 6,
+      "caar_pct": -0.5888,
+      "p_bmp_fdr": 0.38148,
+      "p_cluster_fdr": 0.43281,
+      "p_placebo_fdr": 0.61149
+    },
+    {
+      "slice_group": "ELECTION_STAGE",
+      "slice_name": "Polling_Result",
+      "n_obs": 3725,
+      "n_events": 26,
+      "caar_pct": -0.6064,
+      "p_bmp_fdr": 0.02166,
+      "p_cluster_fdr": 0.31665,
+      "p_placebo_fdr": 0.513
+    },
+    {
+      "slice_group": "ELECTION_STAGE",
+      "slice_name": "Announcement_Dissolution",
+      "n_obs": 1242,
+      "n_events": 10,
+      "caar_pct": -1.0692,
+      "p_bmp_fdr": 0.0,
+      "p_cluster_fdr": 0.43281,
+      "p_placebo_fdr": 0.3744
+    },
+    {
+      "slice_group": "ELECTION_STAGE",
+      "slice_name": "Crisis_Ruling",
+      "n_obs": 314,
+      "n_events": 3,
+      "caar_pct": 0.2955,
+      "p_bmp_fdr": 0.2844,
+      "p_cluster_fdr": 0.58049,
+      "p_placebo_fdr": 0.80973
+    },
+    {
+      "slice_group": "ELECTION_STAGE",
+      "slice_name": "Postponement",
+      "n_obs": 386,
+      "n_events": 2,
+      "caar_pct": 3.4885,
+      "p_bmp_fdr": 0.0,
+      "p_cluster_fdr": NaN,
+      "p_placebo_fdr": 0.2376
+    }
+  ]
+}

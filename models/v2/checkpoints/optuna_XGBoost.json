@@ -1,0 +1,62 @@
+{
+  "best_params": {
+    "n_estimators": 82,
+    "max_depth": 3,
+    "learning_rate": 0.021421886418348784,
+    "subsample": 0.7368209952651108,
+    "colsample_bytree": 0.7925879806965068,
+    "reg_lambda": 9.093929525644105,
+    "min_child_weight": 87
+  },
+  "best_value": 0.011675,
+  "trials": [
+    {
+      "family": "XGBoost",
+      "trial_number": 0,
+      "wf_oos_r2": -0.026547,
+      "wf_mae": 0.034004,
+      "wf_dir_acc_pct": 50.445,
+      "params_json": "{\"n_estimators\": 120, \"max_depth\": 5, \"learning_rate\": 0.04582013868952863, \"subsample\": 0.779597545259111, \"colsample_bytree\": 0.4780093202212183, \"reg_lambda\": 7.978542347074176, \"min_child_weight\": 27}"
+    },
+    {
+      "family": "XGBoost",
+      "trial_number": 1,
+      "wf_oos_r2": -0.020795,
+      "wf_mae": 0.033989,
+      "wf_dir_acc_pct": 50.863,
+      "params_json": "{\"n_estimators\": 199, \"max_depth\": 4, \"learning_rate\": 0.04359666365651395, \"subsample\": 0.6061753482887408, \"colsample_bytree\": 0.8849549260809972, \"reg_lambda\": 60.53448468001081, \"min_child_weight\": 47}"
+    },
+    {
+      "family": "XGBoost",
+      "trial_number": 2,
+      "wf_oos_r2": 0.008307,
+      "wf_mae": 0.033173,
+      "wf_dir_acc_pct": 52.584,
+      "params_json": "{\"n_estimators\": 89, \"max_depth\": 2, \"learning_rate\": 0.018826002986047252, \"subsample\": 0.7574269294896714, \"colsample_bytree\": 0.615972509321058, \"reg_lambda\": 11.963764382790318, \"min_child_weight\": 100}"
+    },
+    {
+      "family": "XGBoost",
+      "trial_number": 3,
+      "wf_oos_r2": 0.011675,
+      "wf_mae": 0.033205,
+      "wf_dir_acc_pct": 52.758,
+      "params_json": "{\"n_estimators\": 82, \"max_depth\": 3, \"learning_rate\": 0.021421886418348784, \"subsample\": 0.7368209952651108, \"colsample_bytree\": 0.7925879806965068, \"reg_lambda\": 9.093929525644105, \"min_child_weight\": 87}"
+    },
+    {
+      "family": "XGBoost",
+      "trial_number": 4,
+      "wf_oos_r2": 0.00681,
+      "wf_mae": 0.033273,
+      "wf_dir_acc_pct": 52.161,
+      "params_json": "{\"n_estimators\": 155, \"max_depth\": 2, \"learning_rate\": 0.035372656148130316, \"subsample\": 0.6511572371061874, \"colsample_bytree\": 0.4325257964926398, \"reg_lambda\": 85.8022251487741, \"min_child_weight\": 146}"
+    },
+    {
+      "family": "XGBoost",
+      "trial_number": 5,
+      "wf_oos_r2": 0.01072,
+      "wf_mae": 0.033263,
+      "wf_dir_acc_pct": 52.639,
+      "params_json": "{\"n_estimators\": 190, \"max_depth\": 3, \"learning_rate\": 0.01225199210177624, \"subsample\": 0.8052699079536471, \"colsample_bytree\": 0.6200762468698007, \"reg_lambda\": 7.206848764305199, \"min_child_weight\": 84}"
+    }
+  ]
+}

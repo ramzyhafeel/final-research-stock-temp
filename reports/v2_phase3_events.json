@@ -1,0 +1,50 @@
+{
+  "phase": 3,
+  "gate": "GATE_03_EVENTS",
+  "raw_events_count": 149,
+  "exact_duplicates_dropped": 7,
+  "master_events_count": 142,
+  "unique_event_dates": 141,
+  "unique_t0_sessions": 140,
+  "unique_clusters": 131,
+  "multi_event_clusters": 10,
+  "date_range": [
+    "2000-02-14",
+    "2025-02-17"
+  ],
+  "category_counts": {
+    "GOVERNMENT_POLICY": 67,
+    "ELECTION": 41,
+    "POLITICAL_ARREST": 34
+  },
+  "election_type_counts": {
+    "Parliamentary": 15,
+    "Provincial": 10,
+    "Presidential": 10,
+    "Local": 6
+  },
+  "election_stage_counts": {
+    "Polling_Result": 27,
+    "Announcement_Dissolution": 10,
+    "Crisis_Ruling": 2,
+    "Postponement": 2
+  },
+  "reaction_gap_rule_b_conservative": {
+    "1": 80,
+    "2": 23,
+    "3": 27,
+    "4": 9,
+    "13": 1,
+    "25": 1,
+    "51": 1
+  },
+  "reaction_gap_rule_a_sensitivity": {
+    "0": 112,
+    "1": 6,
+    "2": 19,
+    "3": 2,
+    "13": 1,
+    "25": 1,
+    "51": 1
+  }
+}

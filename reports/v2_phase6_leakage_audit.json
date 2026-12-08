@@ -1,0 +1,72 @@
+{
+  "phase": 6,
+  "gate": "GATE_06_LEAKAGE_AUDIT",
+  "max_feature_target_corr_h1": 0.11092,
+  "max_feature_target_corr_h5": 0.19086,
+  "check_a_corr_lt_0_25_passed": true,
+  "check_a_h1_unshifted_oos_r2": 0.030844,
+  "check_a_h1_shift1_oos_r2": 0.004192,
+  "check_a_h1_shift1_collapse_passed": true,
+  "check_a_h5_shift1_oos_r2": 0.027222,
+  "check_b_permuted_label_oos_r2": -0.000991,
+  "check_b_permuted_label_dir_acc_pct": 43.18,
+  "check_b_skill_at_chance_passed": true,
+  "check_c_rule_b_strictly_future_t0_passed": true,
+  "check_c_min_fold_purge_gap_sessions": 22,
+  "check_c_purge_ge_21_passed": true,
+  "check_d_scaler_samples_seen": 71185,
+  "check_d_expected_train_n": 71185,
+  "check_d_fold_isolation_passed": true,
+  "folds_summary": [
+    {
+      "fold_id": 1,
+      "regime": "2014-2015 Pre-election & Presidential/Parliamentary Transition",
+      "max_train_date": "2013-11-28",
+      "val_start_date": "2014-01-02",
+      "val_end_date": "2015-12-31",
+      "gap_sessions": 22,
+      "n_train": 34869,
+      "n_val": 9093
+    },
+    {
+      "fold_id": 2,
+      "regime": "2016-2017 IMF EFF & Fiscal Consolidation",
+      "max_train_date": "2015-11-30",
+      "val_start_date": "2016-01-04",
+      "val_end_date": "2017-12-29",
+      "gap_sessions": 22,
+      "n_train": 43941,
+      "n_val": 9044
+    },
+    {
+      "fold_id": 3,
+      "regime": "2018 Constitutional Crisis & 2019 Elections",
+      "max_train_date": "2017-11-28",
+      "val_start_date": "2018-01-02",
+      "val_end_date": "2019-12-31",
+      "gap_sessions": 22,
+      "n_train": 53015,
+      "n_val": 9270
+    },
+    {
+      "fold_id": 4,
+      "regime": "2020-2021 COVID-19 Closure & Retail Liquidity Rally",
+      "max_train_date": "2019-11-28",
+      "val_start_date": "2020-01-02",
+      "val_end_date": "2021-12-31",
+      "gap_sessions": 22,
+      "n_train": 62247,
+      "n_val": 8940
+    },
+    {
+      "fold_id": 5,
+      "regime": "2022 Crisis Stress & 2023 Recovery",
+      "max_train_date": "2021-12-02",
+      "val_start_date": "2022-01-03",
+      "val_end_date": "2023-12-29",
+      "gap_sessions": 22,
+      "n_train": 71185,
+      "n_val": 9110
+    }
+  ]
+}

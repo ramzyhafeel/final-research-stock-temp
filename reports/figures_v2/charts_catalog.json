@@ -1,0 +1,202 @@
+[
+  {
+    "chart_id": "chart_01_aspi_events",
+    "title": "Chart 1: CSE ASPI (Log Scale) & Election Windows (2000\u20132025, n=6,198 sessions, 41 elections)",
+    "how_to_read": "Displays daily ASPI closing index on a logarithmic scale (preventing the 2024\u20132025 rally from compressing 2000\u20132020) with blue diamonds and shaded \u00b15-day windows marking verified election events.",
+    "takeaway": "ASPI rose from 574.2 (2000-01-03) to 22,624.3 (2025-12-31) across 6,198 sessions and 41 election milestones.",
+    "json_file": "chart_01_aspi_events.json",
+    "png_file": "chart_01_aspi_events.png",
+    "csv_file": "chart_01_aspi_events_data.csv",
+    "n_rows_csv": 6198
+  },
+  {
+    "chart_id": "chart_02_aspi_volatility",
+    "title": "Chart 2: ASPI 20-Day Rolling Volatility & Political Events (2000\u20132025, n=6,198 sessions, 142 events)",
+    "how_to_read": "Tracks 20-trading-session annualized ASPI volatility (%) against political event arrivals and labeled macro/political regimes.",
+    "takeaway": "Median annualized ASPI volatility is 11.2%, spiking above 45\u201355% during the 2009 war end, 2020 COVID-19 reopening, and 2022 sovereign debt crisis.",
+    "json_file": "chart_02_aspi_volatility.json",
+    "png_file": "chart_02_aspi_volatility.png",
+    "csv_file": "chart_02_aspi_volatility_data.csv",
+    "n_rows_csv": 6179
+  },
+  {
+    "chart_id": "chart_03_missing_heatmap",
+    "title": "Chart 3: Missing-Data Heatmap by Year & Field (2000\u20132025, n=1,234,429 stock rows, 6,198 market days)",
+    "how_to_read": "Shows percentage of missing values (0% dark, 100% bright red) across market index, market ratio, and equity price fields by year.",
+    "takeaway": "S&P SL20 is 100% missing before 2012-06-27; Milanka was discontinued after 2023-03-31; the 2000 stock archive lacks share volume/turnover; Stock AdjClose is 0% missing across all 26 years.",
+    "json_file": "chart_03_missing_heatmap.json",
+    "png_file": "chart_03_missing_heatmap.png",
+    "csv_file": "chart_03_missing_heatmap_data.csv",
+    "n_rows_csv": 26
+  },
+  {
+    "chart_id": "chart_04_reaction_gap",
+    "title": "Chart 4: Market-Reaction-Gap Distribution (Calendar Days to Effective t0, 2000\u20132025, n=142)",
+    "how_to_read": "Compares calendar days from raw event date to effective trading session t0 under Conservative Rule B (strictly next session for date-only events) vs Rule A (same-day if open).",
+    "takeaway": "Under Rule B, 56.3% (80/142) react at +1 calendar day and 35.2% (50) at +2\u20133d across weekends; Rule A places 78.9% (112/142) on 0d, risking post-close leakage.",
+    "json_file": "chart_04_reaction_gap.json",
+    "png_file": "chart_04_reaction_gap.png",
+    "csv_file": "chart_04_reaction_gap_data.csv",
+    "n_rows_csv": 5
+  },
+  {
+    "chart_id": "chart_05_caar_curves",
+    "title": "Chart 5: Market-Model CAAR Curves by Election Type [-10, +10] (2000\u20132025, n=41 events)",
+    "how_to_read": "Plots Market-Model CAAR anchored at \u03c4 = \u22121 against the 10,000-draw 95% placebo permutation band; curves inside the shaded band are statistically indistinguishable from random trading dates.",
+    "takeaway": "All four election types remain predominantly within their 95% placebo permutation bands across [\u221210, +10], confirming no uniform directional election drift across all cycles.",
+    "json_file": "chart_05_caar_curves.json",
+    "png_file": "chart_05_caar_curves.png",
+    "csv_file": "chart_05_caar_curves_data.csv",
+    "n_rows_csv": 84
+  },
+  {
+    "chart_id": "chart_06_caar_heatmap",
+    "title": "Chart 6: Election CAAR [0,+5] Heatmap by Type \u00d7 Stage (2000\u20132025, n=6,080 obs, 41 events)",
+    "how_to_read": "Displays Market-Model [0,+5] CAAR (%) across election type and stage cells with event/observation counts and cluster-level significance stars (* p<0.05, ** p<0.01).",
+    "takeaway": "No election type \u00d7 stage cell achieves cluster-level statistical significance at p < 0.05, reflecting small event counts per cell and mixed directional reactions.",
+    "json_file": "chart_06_caar_heatmap.json",
+    "png_file": "chart_06_caar_heatmap.png",
+    "csv_file": "chart_06_caar_heatmap_data.csv",
+    "n_rows_csv": 11
+  },
+  {
+    "chart_id": "chart_07_top20_sensitivity",
+    "title": "Chart 7: Frozen Top 20 Sensitive CSE Stocks (Training Period Only: 2000\u20132021, n=52 qualified -> 20 selected)",
+    "how_to_read": "Left: standardized sensitivity across Policy, Arrest, and Election events. Right: equal-weighted CSS ranking with error bars showing sensitivity to count-weighting.",
+    "takeaway": "Top ranked equities (SHL.N0000, AEL.N0000, TJL.N0000) span 10 GICS sectors and remain stable across alternative weightings (Spearman \u03c1 = 0.984).",
+    "json_file": "chart_07_top20_sensitivity.json",
+    "png_file": "chart_07_top20_sensitivity.png",
+    "csv_file": "chart_07_top20_sensitivity_data.csv",
+    "n_rows_csv": 20
+  },
+  {
+    "chart_id": "chart_08_feature_corr",
+    "title": "Chart 8: Training-Only Clustered Feature Correlation Heatmap (2000\u20132021, n=73,342, |r|\u22650.85 pairs=11)",
+    "how_to_read": "Hierarchically clustered Pearson correlation matrix computed strictly on training observations (2000\u20132021) to diagnose multicollinearity.",
+    "takeaway": "Only 11 feature pairs among the 35 core variables exhibit |r| \u2265 0.85 (primarily SMA distance / momentum overlaps), safely handled by tree splits and regularized Ridge.",
+    "json_file": "chart_08_feature_corr.json",
+    "png_file": "chart_08_feature_corr.png",
+    "csv_file": "chart_08_feature_corr_data.csv",
+    "n_rows_csv": 35
+  },
+  {
+    "chart_id": "chart_09_feature_importance",
+    "title": "Chart 9: Feature Importance (SHAP & Validation Permutation across Folds 3\u20135, h=5, n=1,500 SHAP sample)",
+    "how_to_read": "Compares SHAP global magnitude (left, explaining model predictions, not causal mechanisms) with validation permutation importance across Folds 3\u20135 (right, with fold SD error bars).",
+    "takeaway": "Market volatility (aspi_vol_20) and ASPI trend (aspi_sma_dist_20) dominate model attribution; the highest-ranked political feature is pol_days_since.",
+    "json_file": "chart_09_feature_importance.json",
+    "png_file": "chart_09_feature_importance.png",
+    "csv_file": "chart_09_feature_importance_data.csv",
+    "n_rows_csv": 25
+  },
+  {
+    "chart_id": "chart_10_calibration",
+    "title": "Chart 10: Calibration Reliability Diagram (Test 2024\u20132025, h=5, n=9,283)",
+    "how_to_read": "Top: predicted UP probability vs realized UP frequency across deciles (diagonal = perfect calibration). Bottom: distribution of predicted probabilities.",
+    "takeaway": "Test ECE is 0.0777 (Brier=0.2537): isotonic calibration trained on 2000\u20132023 (44.4% UP rate) slightly under-predicts UP probabilities during the 2024\u20132025 bull run (50.4% UP rate).",
+    "json_file": "chart_10_calibration.json",
+    "png_file": "chart_10_calibration.png",
+    "csv_file": "chart_10_calibration_data.csv",
+    "n_rows_csv": 10
+  },
+  {
+    "chart_id": "chart_11_ablation",
+    "title": "Chart 11: Feature-Set Ablation on Held-Out Test (2024\u20132025, h=5, n=9,283)",
+    "how_to_read": "Compares out-of-sample R\u00b2 at h=5 across identical test rows when adding macro (Set B) and category-specific political features (Policy, Arrest, Election, Full Set C), with 95% monthly block-bootstrap CIs.",
+    "takeaway": "Adding political features yields a small non-significant lift over Market+Macro (\u0394R\u00b2=+0.00714, DM p=0.532, CW p=0.128); political news does not provide a statistically significant gain on 2024\u20132025 test data.",
+    "json_file": "chart_11_ablation.json",
+    "png_file": "chart_11_ablation.png",
+    "csv_file": "chart_11_ablation_data.csv",
+    "n_rows_csv": 6
+  },
+  {
+    "chart_id": "chart_12_leaderboard",
+    "title": "Chart 12: Model Leaderboard \u2014 OOS R\u00b2 vs Directional Accuracy (Test 2024\u20132025, h=5, n=9,283)",
+    "how_to_read": "Upper-right quadrant beats both the expanding historical mean (OOS R\u00b2 > 0) and the Always-Up bull-market baseline (50.44%).",
+    "takeaway": "Tree models cluster in the upper-right quadrant (OOS R\u00b2 +0.020 to +0.039, DirAcc 52.8\u201354.2%), whereas Ridge (\u22120.005) and Zero/Drift baselines fail to beat Expanding Mean.",
+    "json_file": "chart_12_leaderboard.json",
+    "png_file": "chart_12_leaderboard.png",
+    "csv_file": "chart_12_leaderboard_data.csv",
+    "n_rows_csv": 13
+  },
+  {
+    "chart_id": "chart_13_actual_vs_pred",
+    "title": "Chart 13: Actual vs Predicted 5-Session Log Returns (Test 2024\u20132025, n=9,283, OOS R\u00b2=+0.0331)",
+    "how_to_read": "Evaluates return forecasts directly (never price levels, which appear trivially accurate). Left shows cross-sectional scatter with positive OLS slope; right compares 20-day rolling predicted vs realized returns.",
+    "takeaway": "Predicted returns exhibit a genuine positive slope (1.09) and track broad 2024 return swings, though single-stock 5-day volatility dwarfs mean return signals (OOS R\u00b2=+0.0331).",
+    "json_file": "chart_13_actual_vs_pred.json",
+    "png_file": "chart_13_actual_vs_pred.png",
+    "csv_file": "chart_13_actual_vs_pred_data.csv",
+    "n_rows_csv": 9283
+  },
+  {
+    "chart_id": "chart_14_error_dist",
+    "title": "Chart 14: Champion Forecast-Error Distribution & Q\u2013Q Plot (Test 2024\u20132025, h=5, n=9,283)",
+    "how_to_read": "Displays forecast residuals (realized minus predicted 5d return in %) and their Normal Q\u2013Q plot to check symmetry and tail behavior.",
+    "takeaway": "Residuals are centered near zero (mean +0.27%, skew +1.49) with leptokurtic fat tails (excess kurtosis 13.6), motivating split-conformal intervals over Gaussian intervals.",
+    "json_file": "chart_14_error_dist.json",
+    "png_file": "chart_14_error_dist.png",
+    "csv_file": "chart_14_error_dist_data.csv",
+    "n_rows_csv": 9283
+  },
+  {
+    "chart_id": "chart_15_event_paths",
+    "title": "Chart 15: Held-Out Event Return Paths & Conformal Bands (2024\u20132025 Events, n=879 horizon-obs, Cov80=76.9%, Cov95=96.1%)",
+    "how_to_read": "Plots predicted return trajectories across discrete horizons (h=1,2,5,10,21) with 80% and 95% adaptive conformal intervals against realized returns on held-out 2024\u20132025 political events.",
+    "takeaway": "Across all 879 held-out event-horizon points, realized returns fall inside the 80% band 76.9% of the time and inside the 95% band 96.1% of the time.",
+    "json_file": "chart_15_event_paths.json",
+    "png_file": "chart_15_event_paths.png",
+    "csv_file": "chart_15_event_paths_data.csv",
+    "n_rows_csv": 879
+  },
+  {
+    "chart_id": "chart_16_confusion_matrix",
+    "title": "Chart 16: Confusion Matrices \u2014 Calibrated Champion Classifier (Test 2024\u20132025, h=5, n=9,283)",
+    "how_to_read": "Left: exact test observation counts. Right: recall per true class (row-normalized %). Note threshold=0.50 on pre-2024 isotonic probabilities.",
+    "takeaway": "Due to the 2024\u20132025 bull-run UP shift (50.4% vs 44.4% pre-2024), the conservative calibrated threshold under-calls UP (12.9% UP recall vs 85.8% DOWN recall, Balanced Acc=49.33%).",
+    "json_file": "chart_16_confusion_matrix.json",
+    "png_file": "chart_16_confusion_matrix.png",
+    "csv_file": "chart_16_confusion_matrix_data.csv",
+    "n_rows_csv": 4
+  },
+  {
+    "chart_id": "chart_17_rolling_oos",
+    "title": "Chart 17: Rolling Out-of-Sample R\u00b2 & Directional Accuracy (Val 2022\u20132023 + Test 2024\u20132025, h=5, n=18,393)",
+    "how_to_read": "Tracks 60-session rolling OOS R\u00b2 and directional accuracy across validation (2022\u20132023) and locked test (2024\u20132025) regimes to expose regime stability vs decay.",
+    "takeaway": "Skill stays positive through 2022\u20132024 (+0.078 OOS R\u00b2 in 2024) before decaying toward zero in late 2025 as the bull trend becomes dominated by macro liquidity.",
+    "json_file": "chart_17_rolling_oos.json",
+    "png_file": "chart_17_rolling_oos.png",
+    "csv_file": "chart_17_rolling_oos_data.csv",
+    "n_rows_csv": 887
+  },
+  {
+    "chart_id": "chart_18_stock_subperiod",
+    "title": "Chart 18: Champion OOS R\u00b2 by Stock & Sub-Period (h=5, Test n=9,283)",
+    "how_to_read": "Left: per-stock Test OOS R\u00b2 with 95% monthly block-bootstrap CIs across all 20 frozen stocks. Right: OOS R\u00b2 across 2022 stress, 2023 recovery, and 2024\u20132025 bull run.",
+    "takeaway": "19/20 frozen stocks achieve positive Test OOS R\u00b2 (led by DIAL.N0000 at +0.0678); sub-period skill peaked in 2024 (+0.0781) and flattened in 2025 (+0.0019).",
+    "json_file": "chart_18_stock_subperiod.json",
+    "png_file": "chart_18_stock_subperiod.png",
+    "csv_file": "chart_18_stock_subperiod_data.csv",
+    "n_rows_csv": 20
+  },
+  {
+    "chart_id": "chart_19_conformal_coverage",
+    "title": "Chart 19: Adaptive Split-Conformal Coverage \u2014 Nominal vs Empirical (Test 2024\u20132025, n=8,971\u20139,370)",
+    "how_to_read": "Compares empirical Test coverage of volatility-normalized split-conformal intervals (calibrated strictly on 2000\u20132023 validation residuals) against 80% and 95% nominal targets.",
+    "takeaway": "Adaptive conformal coverage tracks nominal targets closely across every horizon: 80% achieves 77.9\u201380.2% and 95% achieves 94.7\u201395.4%.",
+    "json_file": "chart_19_conformal_coverage.json",
+    "png_file": "chart_19_conformal_coverage.png",
+    "csv_file": "chart_19_conformal_coverage_data.csv",
+    "n_rows_csv": 5
+  },
+  {
+    "chart_id": "chart_20_event_explorer",
+    "title": "Chart 20: Historical Event Explorer \u2014 JKH.N0000 (Split-Adjusted 10:1) & 2024 Presidential Election CAR (n=231 stocks)",
+    "how_to_read": "Left: split-adjusted JKH price trajectory across the Nov 2024 10:1 share split (smooth, zero artificial crash) with overlaid political events. Right: cross-market CAR profile for the Sept 2024 Presidential Election.",
+    "takeaway": "Across 231 evaluated CSE stocks, the Sept 2024 Presidential Election produced a brief +0.61% abnormal bounce at [0,+1] before fading to -1.15% CAR by [0,+21] (zero significant drift).",
+    "json_file": "chart_20_event_explorer.json",
+    "png_file": "chart_20_event_explorer.png",
+    "csv_file": "chart_20_event_explorer_data.csv",
+    "n_rows_csv": 231
+  }
+]

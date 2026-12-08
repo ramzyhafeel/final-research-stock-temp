@@ -1,0 +1,12 @@
+election_type,stage,n_events,n_obs,caar_0_5_pct,p_cluster
+Presidential,Announcement_Dissolution,4,681,-1.231,0.268
+Presidential,Polling_Result,5,881,-0.349,0.6183
+Presidential,Crisis_Ruling,1,112,-0.25,
+Parliamentary,Announcement_Dissolution,6,561,-0.873,0.2505
+Parliamentary,Polling_Result,7,925,0.253,0.6958
+Parliamentary,Crisis_Ruling,1,26,1.311,
+Parliamentary,Postponement,1,150,9.588,
+Provincial,Polling_Result,10,1497,-1.136,0.1369
+Local,Polling_Result,4,422,-1.152,0.1579
+Local,Crisis_Ruling,1,176,0.493,
+Local,Postponement,1,236,-0.388,

@@ -1,0 +1,8 @@
+dropped_event_id,kept_event_id,event_date,dropped_title,kept_title,reason
+EL-2000-0003,EL-2000-0002,2000-10-10,2000 Sri Lankan Parliamentary General Election,People's Alliance Wins 11th Parliamentary Election,Exact same real-world event on identical date
+GP-2001-0006,GP-2001-0005,2001-01-23,Central Bank of Sri Lanka Floats the Sri Lankan Rupee (LKR),Central Bank Floats Sri Lankan Rupee Abandoning Crawling Peg,Exact same real-world event on identical date
+EL-2001-0007,EL-2001-0006,2001-10-10,Dissolution of Parliament Following Crossover of Ruling Party MPs,President Kumaratunga Dissolves Parliament to Avoid No-Confidence Motion,Exact same real-world event on identical date
+EL-2001-0009,EL-2001-0008,2001-12-05,2001 Sri Lankan Parliamentary General Election,United National Front Wins 12th Parliamentary Election,Exact same real-world event on identical date
+GP-2002-0009,GP-2002-0008,2002-02-22,Signing of Permanent Ceasefire Agreement (CFA) with LTTE,Government and LTTE Sign Permanent Ceasefire Agreement (CFA),Exact same real-world event on identical date
+GP-2002-0011,GP-2002-0010,2002-03-22,Presentation of the 2002 Reform-Oriented National Budget,Government Presents 2002 Budget Introducing Value Added Tax (VAT),Exact same real-world event on identical date
+EL-2004-0013,EL-2004-0012,2004-04-02,2004 Sri Lankan Parliamentary General Election,United People's Freedom Alliance (UPFA) Wins 13th Parliamentary Election,Exact same real-world event on identical date

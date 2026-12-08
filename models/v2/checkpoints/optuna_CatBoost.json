@@ -1,0 +1,60 @@
+{
+  "best_params": {
+    "iterations": 152,
+    "depth": 5,
+    "learning_rate": 0.01552587767837672,
+    "l2_leaf_reg": 73.59661480116785,
+    "border_count": 64
+  },
+  "best_value": 0.011297,
+  "trials": [
+    {
+      "family": "CatBoost",
+      "trial_number": 0,
+      "wf_oos_r2": -0.003737,
+      "wf_mae": 0.033636,
+      "wf_dir_acc_pct": 51.794,
+      "params_json": "{\"iterations\": 125, \"depth\": 6, \"learning_rate\": 0.05107988650278712, \"l2_leaf_reg\": 26.292183092620917, \"border_count\": 64}"
+    },
+    {
+      "family": "CatBoost",
+      "trial_number": 1,
+      "wf_oos_r2": 0.010345,
+      "wf_mae": 0.033151,
+      "wf_dir_acc_pct": 52.287,
+      "params_json": "{\"iterations\": 98, \"depth\": 3, \"learning_rate\": 0.016531717344876743, \"l2_leaf_reg\": 55.201389533955414, \"border_count\": 64}"
+    },
+    {
+      "family": "CatBoost",
+      "trial_number": 2,
+      "wf_oos_r2": 0.011297,
+      "wf_mae": 0.033191,
+      "wf_dir_acc_pct": 52.601,
+      "params_json": "{\"iterations\": 152, \"depth\": 5, \"learning_rate\": 0.01552587767837672, \"l2_leaf_reg\": 73.59661480116785, \"border_count\": 64}"
+    },
+    {
+      "family": "CatBoost",
+      "trial_number": 3,
+      "wf_oos_r2": 0.006313,
+      "wf_mae": 0.033319,
+      "wf_dir_acc_pct": 52.051,
+      "params_json": "{\"iterations\": 180, \"depth\": 3, \"learning_rate\": 0.020336573418102074, \"l2_leaf_reg\": 8.3140195149031, \"border_count\": 64}"
+    },
+    {
+      "family": "CatBoost",
+      "trial_number": 4,
+      "wf_oos_r2": 0.00067,
+      "wf_mae": 0.033412,
+      "wf_dir_acc_pct": 52.043,
+      "params_json": "{\"iterations\": 116, \"depth\": 5, \"learning_rate\": 0.03091111978955097, \"l2_leaf_reg\": 11.21101236532863, \"border_count\": 64}"
+    },
+    {
+      "family": "CatBoost",
+      "trial_number": 5,
+      "wf_oos_r2": 0.003963,
+      "wf_mae": 0.033371,
+      "wf_dir_acc_pct": 51.935,
+      "params_json": "{\"iterations\": 154, \"depth\": 3, \"learning_rate\": 0.02446132889127789, \"l2_leaf_reg\": 13.807454499059872, \"border_count\": 64}"
+    }
+  ]
+}

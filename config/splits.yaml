@@ -1,0 +1,61 @@
+# Chronological Split Protocol (Locked Prior to Modeling & Stock Selection)
+# Enforces zero shuffling, >= 21 trading-session purge/embargo, and cluster integrity.
+
+seed: 42
+purge_embargo_sessions: 21  # Must be >= max forecast horizon (h = 21)
+
+partitions:
+  train:
+    start_date: "2000-01-03"
+    end_date: "2021-12-31"
+    justification: >
+      Covers 22 years of CSE regimes (civil war, 2009-2011 post-war boom, 2015-2019 political transitions,
+      and 2020-2021 COVID-19 shock/recovery) with 117 political events (55 Policy, 36 Election, 26 Arrest).
+  validation:
+    start_date: "2022-01-01"
+    end_date: "2023-12-31"
+    justification: >
+      Covers 2 distinct out-of-sample regimes: 2022 sovereign debt default / Aragalaya crisis (stress)
+      and 2023 IMF EFF stabilization (recovery), with 15 political events (10 Policy, 4 Arrest, 1 Election).
+  test:
+    start_date: "2024-01-01"
+    end_date: "2025-12-31"
+    locked: true
+    justification: >
+      Final held-out test block (used ONCE after all model decisions are frozen). Covers the 2024-2025
+      bull run and the 2024 Presidential & Parliamentary election cycle (10 political events).
+
+walk_forward_cv:
+  # 5 expanding-window folds within 2000-2023 (never touching 2024-2025 test).
+  # Purge/embargo of 21 sessions applied between each fold's train_end and val_start.
+  folds:
+    - fold_id: 1
+      train_end: "2013-12-31"
+      val_start: "2014-01-01"
+      val_end: "2015-12-31"
+      regime: "2014-2015 Pre-election & Presidential/Parliamentary Transition"
+    - fold_id: 2
+      train_end: "2015-12-31"
+      val_start: "2016-01-01"
+      val_end: "2017-12-31"
+      regime: "2016-2017 IMF EFF & Fiscal Consolidation"
+    - fold_id: 3
+      train_end: "2017-12-31"
+      val_start: "2018-01-01"
+      val_end: "2019-12-31"
+      regime: "2018 Constitutional Crisis & 2019 Elections"
+    - fold_id: 4
+      train_end: "2019-12-31"
+      val_start: "2020-01-01"
+      val_end: "2021-12-31"
+      regime: "2020-2021 COVID-19 Closure & Retail Liquidity Rally"
+    - fold_id: 5
+      train_end: "2021-12-31"
+      val_start: "2022-01-01"
+      val_end: "2023-12-31"
+      regime: "2022 Crisis Stress & 2023 Recovery"
+
+sub_periods:
+  stress_2022: ["2022-01-01", "2022-12-31"]
+  recovery_2023: ["2023-01-01", "2023-12-31"]
+  bull_run_2024_2025: ["2024-01-01", "2025-12-31"]

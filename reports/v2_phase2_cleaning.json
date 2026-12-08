@@ -1,0 +1,204 @@
+{
+  "phase": 2,
+  "gate": "GATE_02_CLEANING",
+  "elapsed_seconds": 118.74,
+  "calendar": {
+    "full_indices_rows": 9772,
+    "full_date_min": "1985-01-02",
+    "full_date_max": "2025-12-31",
+    "calendar_2000_2025_sessions": 6198,
+    "sp_sl20_non_null_2000_2025": 3210,
+    "sp_sl20_start_date": "2012-06-27",
+    "duplicate_dates_removed": 1,
+    "missing_turnover_2000_2025": 0,
+    "missing_per_2000_2025": 5
+  },
+  "stock_cleaning": {
+    "raw_parsed_rows": 1258679,
+    "security_type_counts_raw": {
+      "N": 1165781,
+      "X": 72330,
+      "": 12529,
+      "D": 2580,
+      "P": 2141,
+      "R": 1892,
+      "U": 1244,
+      "W": 182
+    },
+    "non_equity_dropped": 20568,
+    "duplicates_dropped": 3493,
+    "unmatched_calendar_dates_dropped": 189,
+    "final_cleaned_rows": 1234429,
+    "unique_equity_symbols": 397,
+    "unique_company_codes": 372,
+    "date_min": "2000-01-03",
+    "date_max": "2025-12-31",
+    "zero_volume_rows_2001_2025": 33,
+    "non_consecutive_trade_rows": 138544,
+    "extreme_jump_rows_gt_3x": 94,
+    "splits_applied_count": 132,
+    "splits_skipped_count": 1,
+    "jkh_2024_11_06_split_verification": {
+      "raw_unadjusted_log_ret": -2.3049,
+      "split_adjusted_log_ret": -0.0024
+    }
+  },
+  "file_breakdown": [
+    {
+      "file": "2000 data.xls",
+      "sheets_parsed": 1,
+      "records": 19254,
+      "seconds": 0.17
+    },
+    {
+      "file": "2001 data.xls",
+      "sheets_parsed": 1,
+      "records": 21670,
+      "seconds": 0.5
+    },
+    {
+      "file": "2002 data.xls",
+      "sheets_parsed": 1,
+      "records": 26159,
+      "seconds": 3.26
+    },
+    {
+      "file": "2003 data.xls",
+      "sheets_parsed": 1,
+      "records": 29305,
+      "seconds": 3.55
+    },
+    {
+      "file": "2004 data.xls",
+      "sheets_parsed": 1,
+      "records": 32755,
+      "seconds": 4.15
+    },
+    {
+      "file": "2005 data.xls",
+      "sheets_parsed": 1,
+      "records": 38449,
+      "seconds": 4.67
+    },
+    {
+      "file": "2006 Data.xls",
+      "sheets_parsed": 1,
+      "records": 37800,
+      "seconds": 5.28
+    },
+    {
+      "file": "2007 Data.xls",
+      "sheets_parsed": 1,
+      "records": 37181,
+      "seconds": 4.58
+    },
+    {
+      "file": "2008 Data.xls",
+      "sheets_parsed": 1,
+      "records": 39007,
+      "seconds": 4.99
+    },
+    {
+      "file": "2009 Data.xls",
+      "sheets_parsed": 1,
+      "records": 40706,
+      "seconds": 5.12
+    },
+    {
+      "file": "2010 Data.xls",
+      "sheets_parsed": 1,
+      "records": 48535,
+      "seconds": 5.67
+    },
+    {
+      "file": "2011 Data.xls",
+      "sheets_parsed": 1,
+      "records": 57599,
+      "seconds": 6.85
+    },
+    {
+      "file": "2012 Data.xls",
+      "sheets_parsed": 1,
+      "records": 61220,
+      "seconds": 7.53
+    },
+    {
+      "file": "2013 Data.xls",
+      "sheets_parsed": 1,
+      "records": 61153,
+      "seconds": 7.3
+    },
+    {
+      "file": "2014 Data.xls",
+      "sheets_parsed": 1,
+      "records": 62963,
+      "seconds": 7.34
+    },
+    {
+      "file": "2015 Data .xlsx",
+      "sheets_parsed": 1,
+      "records": 58392,
+      "seconds": 7.66
+    },
+    {
+      "file": "2016 Data.xls",
+      "sheets_parsed": 1,
+      "records": 54849,
+      "seconds": 1.43
+    },
+    {
+      "file": "2017 Data.xls",
+      "sheets_parsed": 1,
+      "records": 56252,
+      "seconds": 1.68
+    },
+    {
+      "file": "2018 Data.xls",
+      "sheets_parsed": 1,
+      "records": 53921,
+      "seconds": 1.67
+    },
+    {
+      "file": "2019 Data.xls",
+      "sheets_parsed": 1,
+      "records": 52946,
+      "seconds": 1.8
+    },
+    {
+      "file": "2020 Data.xls",
+      "sheets_parsed": 1,
+      "records": 50925,
+      "seconds": 1.61
+    },
+    {
+      "file": "2021 Data.xls",
+      "sheets_parsed": 4,
+      "records": 63171,
+      "seconds": 2.19
+    },
+    {
+      "file": "2022 Data.xls",
+      "sheets_parsed": 4,
+      "records": 61093,
+      "seconds": 2.05
+    },
+    {
+      "file": "2023 Data.csv",
+      "sheets_parsed": 1,
+      "records": 62501,
+      "seconds": 1.56
+    },
+    {
+      "file": "2024 Data.xls",
+      "sheets_parsed": 1,
+      "records": 63332,
+      "seconds": 1.95
+    },
+    {
+      "file": "2025 Data.xlsx",
+      "sheets_parsed": 1,
+      "records": 67541,
+      "seconds": 3.06
+    }
+  ]
+}

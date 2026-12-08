@@ -1,0 +1,107 @@
+# CSE NewsPredict Configuration
+project:
+  name: "CSE NewsPredict"
+  title: "News-Driven Stock Market Prediction Using Machine Learning"
+  subtitle: "An Analysis of Government Policy Changes, Political Arrests and Elections in Sri Lanka"
+  version: "1.0.0"
+  timezone: "Asia/Colombo"
+
+data:
+  raw_stock_dir: "stock-data"
+  raw_events_dir: "events-data"
+  interim_dir: "data/interim"
+  processed_dir: "data/processed"
+  features_dir: "data/features"
+  exports_dir: "data/exports"
+  news_cache_dir: "data/news_cache"
+  market_cache_dir: "data/market_cache"
+  cleaned_stock_file: "data/processed/cleaned_stock_data.parquet"
+  cleaned_events_file: "data/processed/cleaned_political_events.parquet"
+  selected_stocks_file: "data/processed/selected_stocks.json"
+  master_excel_file: "data/exports/CSE_Political_News_Master_Dataset.xlsx"
+
+event_study:
+  estimation_window: 120
+  min_estimation_obs: 30
+  event_windows:
+    - [-1, 1]
+    - [0, 1]
+    - [0, 5]
+    - [0, 21]
+    - [-5, 5]
+  target_horizons: [1, 5, 21]
+  significance_level: 0.05
+  top_n_stocks: 20
+
+news_collection:
+  refresh_interval_minutes: 15
+  request_timeout_seconds: 15
+  user_agent: "CSENewsPredictAcademicResearch/1.0 (+https://github.com/cse-newspredict/research)"
+  sources:
+    - id: "daily_mirror"
+      name: "Daily Mirror Sri Lanka"
+      url: "https://www.dailymirror.lk"
+      rss_urls:
+        - "https://www.dailymirror.lk/RSS_Feeds/breaking-news"
+        - "https://www.dailymirror.lk/RSS_Feeds/news"
+      category_hint: "general"
+      enabled: true
+    - id: "daily_ft"
+      name: "Daily FT"
+      url: "https://www.ft.lk"
+      rss_urls:
+        - "https://www.ft.lk/rss"
+        - "https://www.ft.lk/news/55"
+      category_hint: "economy"
+      enabled: true
+    - id: "adaderana"
+      name: "Ada Derana"
+      url: "http://www.adaderana.lk"
+      rss_urls:
+        - "http://www.adaderana.lk/rss.php"
+      category_hint: "general"
+      enabled: true
+    - id: "economynext"
+      name: "EconomyNext"
+      url: "https://economynext.com"
+      rss_urls:
+        - "https://economynext.com/feed/"
+      category_hint: "economy"
+      enabled: true
+    - id: "newsfirst"
+      name: "Newsfirst Sri Lanka"
+      url: "https://www.newsfirst.lk"
+      rss_urls:
+        - "https://www.newsfirst.lk/feed/"
+      category_hint: "general"
+      enabled: true
+    - id: "cbsl"
+      name: "Central Bank of Sri Lanka"
+      url: "https://www.cbsl.gov.lk"
+      press_releases_url: "https://www.cbsl.gov.lk/en/press/press-releases"
+      category_hint: "policy"
+      enabled: true
+    - id: "election_commission"
+      name: "Election Commission of Sri Lanka"
+      url: "https://elections.gov.lk"
+      category_hint: "election"
+      enabled: true
+    - id: "government_news_portal"
+      name: "Government News Portal (News.lk)"
+      url: "https://www.news.lk"
+      rss_urls:
+        - "https://www.news.lk/news?format=feed&type=rss"
+      category_hint: "policy"
+      enabled: true
+
+models:
+  horizons: [1, 5, 21]
+  random_state: 42
+  split_ratios:
+    train: 0.70
+    validation: 0.15
+    test: 0.15
+  stable_threshold_pct: 0.5
+  hardware:
+    use_gpu: false  # Auto-fallback to CPU when discrete GPU unavailable
+    num_threads: 14

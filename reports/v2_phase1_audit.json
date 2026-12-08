@@ -1,0 +1,92 @@
+{
+  "phase": 1,
+  "gate": "GATE_01_AUDIT",
+  "status": "PASSED",
+  "originals_modified": false,
+  "market_indices": {
+    "source_file": "stock-data/07Market Indices - Daily.xls",
+    "aspi_date_range": ["1985-01-02", "2025-12-31"],
+    "aspi_total_rows": 9773,
+    "aspi_duplicate_dates": 1,
+    "aspi_duplicate_date_value": "2010-06-30",
+    "aspi_2000_2025_trading_days": 6199,
+    "sp_sl20_date_range": ["2012-06-27", "2025-12-31"],
+    "sp_sl20_valid_days": 3210,
+    "milanka_date_range": ["1985-01-02", "2023-03-31"],
+    "milanka_valid_days": 7835,
+    "invalid_aspi_nonpositive": 0,
+    "major_closures_ge_7d_2000_2025": [
+      {"prev_date": "2006-04-10", "reopen_date": "2006-04-17", "calendar_days": 7, "reason": "Sinhala & Tamil New Year week"},
+      {"prev_date": "2009-04-08", "reopen_date": "2009-04-15", "calendar_days": 7, "reason": "Sinhala & Tamil New Year week"},
+      {"prev_date": "2020-03-13", "reopen_date": "2020-03-20", "calendar_days": 7, "reason": "COVID-19 initial trading halt"},
+      {"prev_date": "2020-03-20", "reopen_date": "2020-05-11", "calendar_days": 52, "reason": "COVID-19 pandemic market closure"},
+      {"prev_date": "2022-04-08", "reopen_date": "2022-04-25", "calendar_days": 17, "reason": "2022 Economic Crisis / Holiday & SEC halt"}
+    ]
+  },
+  "market_stats_and_ratios": {
+    "daily_stats_file": "stock-data/11Market Statistics-Daily.xls",
+    "daily_stats_range": ["1994-01-03", "2025-12-31"],
+    "daily_stats_2000_2025_rows": 6198,
+    "daily_ratios_file": "stock-data/10Market Ratios - Daily.xls",
+    "daily_ratios_range": ["1996-01-02", "2025-12-31"],
+    "daily_ratios_2000_2025_rows": 6200,
+    "gics_daily_file": "stock-data/39GICS-Daily.xlsx",
+    "gics_daily_start": "2016-04-05"
+  },
+  "raw_stock_archives": {
+    "archive_zips": [
+      "30Daily Shares Price List - 1991-2000.zip",
+      "31Daily Shares Price List -2001-2010.zip",
+      "32Daily Shares Price List -2011-2020.zip",
+      "33Daily Shares Price List -2021-2025.zip"
+    ],
+    "year_files_2000_2025": 26,
+    "v1_bugs_identified": [
+      "2021 Data.xls and 2022 Data.xls have 4 quarterly sheets (Q1-Q4); v1 only read sheet 0 (Q1), losing ~93k rows across Q2-Q4 2021 and Q2-Q4 2022",
+      "2000 data.xls uses 3-col (Date, Code, Price) format skipped by v1",
+      "2001 data.xls has truncated 10-char IDs (e.g. COMB-N-000) and a second block in cols 10-12",
+      "2009 Data.xls has 53 AAIC rows before the first Company Id header on row 63",
+      "parse_tabular_df used `or 0.0` on pandas Series/NaN which preserves NaN",
+      "05Sub Division (Share Splits).xls splits (e.g. JKH 1:10 on 2024-11-05) were unadjusted",
+      "07Market Indices - Daily.xls S&P SL20 header is on row 3 while ASPI/MPI are on row 4, plus 1 duplicate date (2010-06-30)"
+    ]
+  },
+  "corporate_actions": {
+    "dividends_sheets_2000_2025": 26,
+    "scrip_dividends_sheets_2000_2025": 16,
+    "bonus_issues_sheets_2000_2025": 26,
+    "rights_issues_sheets_2000_2025": 26,
+    "share_splits_sheets_2009_2025": 17,
+    "listings_delistings_sheets_2000_2025": 26
+  },
+  "events": {
+    "source_files": [
+      "events-data/Master_Events.csv",
+      "events-data/Elections.csv",
+      "events-data/Government_Policies.csv",
+      "events-data/Sri_Lanka_Events_CSE_2000_2025.xlsx"
+    ],
+    "raw_count": 149,
+    "date_range": ["2000-02-14", "2025-02-17"],
+    "category_counts_raw": {
+      "Government Policy Decision": 70,
+      "Election": 45,
+      "Political Arrest": 34
+    },
+    "election_true_type_counts_raw": {
+      "Parliamentary": 19,
+      "Provincial": 10,
+      "Presidential": 9,
+      "Local": 6,
+      "Other": 1
+    },
+    "timestamp_availability": {
+      "events_with_intraday_timestamp": 0,
+      "date_only_events": 149
+    },
+    "exact_duplicate_pairs_found": 7,
+    "same_date_distinct_pairs_found": 1,
+    "reaction_gap_calendar_days_rule_a_ge": {"0": 119, "1": 6, "2": 19, "3": 2, "13": 1, "25": 1, "51": 1},
+    "reaction_gap_calendar_days_rule_b_gt_conservative": {"1": 83, "2": 24, "3": 29, "4": 10, "13": 1, "25": 1, "51": 1}
+  }
+}

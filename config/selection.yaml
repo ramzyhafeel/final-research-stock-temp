@@ -1,0 +1,32 @@
+# Pre-Registered Model Selection Protocol (Locked Prior to Validation & Test Evaluation)
+
+primary_metric:
+  name: "oos_r2_campbell_thompson"
+  horizon: 5
+  definition: "1 - sum((y_true - y_pred)^2) / sum((y_true - y_hist_mean)^2) where y_hist_mean is the expanding training mean up to the fold origin"
+  direction: "maximize"
+
+secondary_metrics:
+  - name: "directional_accuracy_pct"
+    horizon: 5
+    baseline_comparison: ["always_up", "expanding_mean", "last_return"]
+  - name: "balanced_accuracy_pct"
+    horizon: 5
+  - name: "brier_score"
+    horizon: 5
+    on_calibrated_probs: true
+  - name: "mae"
+    horizon: 5
+  - name: "rmse"
+    horizon: 5
+
+selection_rule:
+  validation_protocol: "5-fold expanding-window walk-forward CV inside 2000-2023 with >=21-session purge/embargo"
+  champion_selection: "Highest mean walk-forward OOS R2 at h=5 (tie-breaker: lower validation MAE at h=5, then Model Confidence Set / SPA test)"
+  calibration_rule: "Fit isotonic or Platt (logistic) calibration strictly on validation fold out-of-fold predictions; pick method with lower validation Brier score"
+  conformal_rule: "Split-conformal / adaptive time-aware quantile intervals calibrated on validation residuals for nominal 80% and 95% coverage"
+  leakage_alarm:
+    horizon: 5
+    max_honest_directional_accuracy_pct: 65.0
+    max_honest_oos_r2: 0.15
+    action_if_exceeded: "STOP immediately, audit for data leakage, and report before continuing"

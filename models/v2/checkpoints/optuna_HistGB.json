@@ -1,0 +1,60 @@
+{
+  "best_params": {
+    "max_iter": 146,
+    "max_depth": 3,
+    "learning_rate": 0.01835831878100654,
+    "min_samples_leaf": 92,
+    "l2_regularization": 5.954553793888989
+  },
+  "best_value": 0.011612,
+  "trials": [
+    {
+      "family": "HistGB",
+      "trial_number": 0,
+      "wf_oos_r2": -0.044176,
+      "wf_mae": 0.034458,
+      "wf_dir_acc_pct": 50.784,
+      "params_json": "{\"max_iter\": 112, \"max_depth\": 6, \"learning_rate\": 0.04582013868952863, \"min_samples_leaf\": 132, \"l2_regularization\": 1.841072920573868}"
+    },
+    {
+      "family": "HistGB",
+      "trial_number": 1,
+      "wf_oos_r2": 0.000797,
+      "wf_mae": 0.033516,
+      "wf_dir_acc_pct": 52.672,
+      "params_json": "{\"max_iter\": 81, \"max_depth\": 3, \"learning_rate\": 0.06056685237625633, \"min_samples_leaf\": 132, \"l2_regularization\": 15.958573588141263}"
+    },
+    {
+      "family": "HistGB",
+      "trial_number": 2,
+      "wf_oos_r2": -0.03816,
+      "wf_mae": 0.034445,
+      "wf_dir_acc_pct": 50.278,
+      "params_json": "{\"max_iter\": 62, \"max_depth\": 6, \"learning_rate\": 0.0564638664293258, \"min_samples_leaf\": 66, \"l2_regularization\": 2.03664420268309}"
+    },
+    {
+      "family": "HistGB",
+      "trial_number": 3,
+      "wf_oos_r2": 0.006183,
+      "wf_mae": 0.033483,
+      "wf_dir_acc_pct": 51.823,
+      "params_json": "{\"max_iter\": 85, \"max_depth\": 4, \"learning_rate\": 0.02977846306223348, \"min_samples_leaf\": 103, \"l2_regularization\": 3.124565071260871}"
+    },
+    {
+      "family": "HistGB",
+      "trial_number": 4,
+      "wf_oos_r2": 0.011612,
+      "wf_mae": 0.033303,
+      "wf_dir_acc_pct": 52.722,
+      "params_json": "{\"max_iter\": 146, \"max_depth\": 3, \"learning_rate\": 0.01835831878100654, \"min_samples_leaf\": 92, \"l2_regularization\": 5.954553793888989}"
+    },
+    {
+      "family": "HistGB",
+      "trial_number": 5,
+      "wf_oos_r2": -0.001758,
+      "wf_mae": 0.033609,
+      "wf_dir_acc_pct": 52.494,
+      "params_json": "{\"max_iter\": 170, \"max_depth\": 3, \"learning_rate\": 0.029133990367338457, \"min_samples_leaf\": 131, \"l2_regularization\": 1.199272452295516}"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "phase": 12,
+  "gate": "GATE_12_NEWS_NLP",
+  "classifier_type": "Rules-based two-stage regex word-boundary classifier (no fake supervised claims)",
+  "historical_event_text_availability": "Historical events (2000-2025) do not include archival full-text news articles; the stock ML model uses structured category/stage/recency features only.",
+  "live_db_articles_total": 42,
+  "live_db_category_counts": {"OTHER": 39, "GOVERNMENT_POLICY": 3},
+  "live_cycle_retrieved": 25,
+  "active_rss_sources": ["Ada Derana 24x7"],
+  "blocked_or_empty_sources": {
+    "Daily Mirror Sri Lanka": "0 entries",
+    "Daily FT": "0 entries",
+    "EconomyNext": "HTTP 403",
+    "Newsfirst": "HTTP 403",
+    "News.lk": "HTTP 307",
+    "CBSL / Election Commission": "0 entries / timeout"
+  },
+  "rules_eval_on_142_historical_events": {
+    "accuracy": 0.873,
+    "weighted_f1": 0.90,
+    "macro_f1_over_4_classes": 0.680,
+    "per_class_f1": {"ELECTION": 0.94, "POLITICAL_ARREST": 0.91, "GOVERNMENT_POLICY": 0.87}
+  }
+}
